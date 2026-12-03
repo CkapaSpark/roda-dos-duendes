@@ -2,7 +2,7 @@
 
 const outcomes = [
   { title: "1 Doce", label: ["1 Doce"], odds: 20, prize: true, color: "#b77a2d", elf: "Sandra.jpg", message: "O saco do Pai Natal abriu uma nesga. Vai buscar o teu doce!" },
-  { title: "2 Doces", label: ["2 Doces"], odds: 10, prize: true, color: "#286851", elf: "Maria.jpg", message: "Dois doces! Partilhar fica ao teu critério." },
+  { title: "Bolacha de Natal", label: ["Bolacha", "de Natal"], odds: 10, prize: true, color: "#286851", elf: "Maria.jpg", message: "Ganhaste uma bolacha de Natal. Bom apetite!" },
   { title: "Prémio surpresa", label: ["Prémio", "surpresa"], odds: 15, prize: true, color: "#a33035", elf: "Carlos.jpg", message: "Os duendes guardaram-te uma surpresa. Pede o teu prémio à organização!" },
   { title: "Conta uma piada", label: ["Conta", "uma piada"], odds: 10, color: "#27624e", elf: "Joana.jpg", message: "Conta uma piada à sala. Piadas secas também contam!" },
   { title: "Dança de Natal", label: ["Dança", "de Natal"], odds: 10, color: "#97313a", elf: "Sandra.jpg", message: "Cinco segundos de dança natalícia. Vale improvisar!" },
