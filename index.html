@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#092b24">
+  <meta name="description" content="A roda de Natal da CarmoFarm, com doces, desafios e um prémio surpresa.">
+  <title>Roda dos Duendes CarmoFarm — Natal 2026</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div id="snow" aria-hidden="true"></div>
+  <div id="lights" aria-hidden="true"></div>
+  <main class="shell">
+    <header class="masthead">
+      <span class="brand">Carmo<span>Farm</span></span>
+      <div class="toolbar">
+        <button id="sound" class="quiet" type="button" aria-pressed="true" aria-label="Som"><span aria-hidden="true">♫</span> <span id="sound-label">Som ligado</span></button>
+        <button id="test-sound" class="quiet" type="button">Testar som</button>
+        <button id="fullscreen" class="quiet" type="button"><span aria-hidden="true">⛶</span> <span id="fullscreen-label">Ecrã inteiro</span></button>
+      </div>
+    </header>
+
+    <section class="intro">
+      <p class="edition"><span aria-hidden="true">✦</span> Natal 2026 <span aria-hidden="true">✦</span></p>
+      <h1>Roda dos Duendes</h1>
+    </section>
+
+    <section class="play" aria-label="Roda de Natal">
+        <div class="stage">
+          <div class="elf elf-sandra"><img src="images/Sandra.jpg" alt="Sandra"></div>
+          <div class="elf elf-maria"><img src="images/Maria.jpg" alt="Maria"></div>
+          <div class="elf elf-carlos"><img src="images/Carlos.jpg" alt="Carlos"></div>
+          <div class="elf elf-it"><img src="images/It%20boy.jpg" alt="Duende de IT"></div>
+          <div class="elf elf-joana"><img src="images/Joana.jpg" alt="Joana"></div>
+          <div class="wheel">
+            <div class="pointer" aria-hidden="true"></div>
+            <canvas id="wheel" width="1000" height="1000" aria-hidden="true"></canvas>
+            <button id="spin" class="spin" type="button">Girar</button>
+          </div>
+        </div>
+        <p id="prompt" class="prompt">Carrega no centro da roda para jogar.</p>
+        <noscript><p class="prompt">Ativa o JavaScript no navegador para jogar.</p></noscript>
+    </section>
+  </main>
+
+  <dialog id="result-dialog" class="result-dialog" aria-labelledby="popup-title" aria-describedby="popup-copy">
+    <img id="popup-elf" alt="">
+    <p id="popup-label" class="edition"></p>
+    <h2 id="popup-title"></h2>
+    <p id="popup-copy"></p>
+    <form method="dialog"><button class="primary" type="submit" autofocus>Voltar à roda</button></form>
+  </dialog>
+
+  <audio id="game-audio" src="sounds/roda.wav" preload="auto"></audio>
+  <div id="confetti" aria-hidden="true"></div>
+</body>
+</html>
